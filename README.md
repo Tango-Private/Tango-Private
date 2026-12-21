@@ -13,12 +13,12 @@
 - 📄 Know about my experiences **[Click](https://drive.google.com/file/d/1FXNvglffBcZTADYIEx2gSXEQDdwpcEOw/view?usp=sharing)**
 
 <h3 align="left">Certificate:</h3>
-<a href="https://www.coursera.org/account/accomplishments/specialization/certificate/TQJPD8IOBGKV" target="blank"><img align="center" src="https://github.com/TangO-271/TangO-271/blob/main/IBM_AI_Engineer_Certificate.png" alt="IBM AI Engineer Certificate" height="400" width="520" /></a>
+<a href="https://www.coursera.org/account/accomplishments/specialization/certificate/TQJPD8IOBGKV" target="blank"><img align="center" src="https://github.com/Tango-Private/Tango-Private/blob/main/IBM_AI_Engineer_Certificate.png" alt="IBM AI Engineer Certificate" height="400" width="520" /></a>
 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://github.com/ TangO-271" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt=" TangO-271" height="30" width="40" /></a>
+<a href="https://github.com/ Tango-Private" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt=" TangO-271" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/Piriyakorn Suphakitcharoen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Piriyakorn Suphakitcharoen" height="30" width="40" /></a>
 <a href="https://kaggle.com/TangO2712" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="TangO2712" height="30" width="40" /></a>
 <a href="https://fb.com/พิริยกร ศุภกิจเจริญ" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="พิริยกร ศุภกิจเจริญ" height="30" width="40" /></a>
